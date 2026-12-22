@@ -1,0 +1,11 @@
+A machine-learning interatomic potential for vanadium-based alloys in the V–Ti–Cr ternary system, developed using the DPA-1 architecture implemented in DeePMD-kit.
+
+The potential was constructed using a two-stage transfer learning workflow. The model was initially pretrained on atomic configurations labeled using the universal MatterSim interatomic potential and subsequently fine-tuned on reference DFT data calculated with VASP using the PBE exchange–correlation functional.
+
+The model was applied to large-scale molecular dynamics simulations of vanadium-based alloys, including calculations of Young's modulus, bulk modulus, Poisson's ratio, and the melting temperature of pure vanadium.
+
+The reported root-mean-square errors relative to the DFT reference data are 9.2 meV/atom for energies, 0.23 eV/Å for force components, 6.2 meV/Å³ for stress components, and 71 meV/atom for virials.
+
+The potential is intended for computational investigations of the structural, mechanical, and thermodynamic properties of V–Ti–Cr alloys, with particular relevance to structural materials for fusion energy applications.
+
+This research was supported by the Russian Science Foundation (Project No. 25-29-01649).
