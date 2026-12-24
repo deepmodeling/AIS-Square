@@ -1,0 +1,10 @@
+title: DPA-4.5
+publisher: anyangml
+license: CC BY NC 4.0
+repo:
+    - https://store.aissquare.com/models/66353358-ef62-4e7b-8a26-1ad1cc34daf7/DPA-4.5-Mini.pt
+    - https://store.aissquare.com/models/66353358-ef62-4e7b-8a26-1ad1cc34daf7/DPA-4.5-Plus.pt
+    - https://store.aissquare.com/models/66353358-ef62-4e7b-8a26-1ad1cc34daf7/input_mini.json
+    - https://store.aissquare.com/models/66353358-ef62-4e7b-8a26-1ad1cc34daf7/input_plus.json
+reference: []
+author: '[{"email":"pengay@aisi.ac.cn","firstName":"Anyang","lastName":"Peng","position":0,"id":0},{"email":"litc@aisi.ac.cn","firstName":"Tiancheng","lastName":"Li","position":1,"id":1}]'
